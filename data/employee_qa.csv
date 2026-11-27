@@ -1,0 +1,1001 @@
+id,question,answer,label
+1,Could you explain: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+2,Please tell me: Who approves my vacation?,Your manager approves vacation requests.,HR
+3,I have a question: How do I launch a campaign?,Use the campaign management platform.,Marketing
+4,I have a question: How do I measure customer retention?,Track repeat customer activity.,Marketing
+5,I would like to know: How can I request time off?,Submit a request in Workday.,HR
+6,Who approves my expenses?,Your authorized manager approves expenses.,Finance
+7,How do I submit expenses?,Use the expense management portal.,Finance
+8,I would like to know: How do I check my PTO balance?,Check your Workday profile.,HR
+9,Quick question: How do I submit expenses?,Use the expense management portal.,Finance
+10,How do I report sick leave?,Notify your manager.,HR
+11,Please tell me: What is customer segmentation?,Grouping customers by shared characteristics.,Marketing
+12,Please tell me: How do I generate leads?,Use approved marketing campaigns.,Marketing
+13,I would like to know: How do I launch a campaign?,Use the campaign management platform.,Marketing
+14,I would like to know: Can I expense a hotel?,Follow the travel expense policy.,Finance
+15,¿Cómo presento mis gastos?,Use the expense portal.,Finance
+16,Could you explain: How do I update my benefits?,Visit the employee benefits portal.,HR
+17,I have a question: How do I request a refund?,Contact the finance department.,Finance
+18,Quick question: How do I request PTO?,Submit a request in Workday.,HR
+19,Quick question: How do I update my benefits?,Visit the employee benefits portal.,HR
+20,I would like to know: How do I launch a campaign?,Use the campaign management platform.,Marketing
+21,Quick question: How do I request PTO?,Submit a request in Workday.,HR
+22,Could you explain: How do I report sick leave?,Notify your manager.,HR
+23,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+24,Could you explain: Who approves my vacation?,Your manager approves vacation requests.,HR
+25,Quick question: How do I update my benefits?,Visit the employee benefits portal.,HR
+26,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+27,I would like to know: How do I check my PTO balance?,Check your Workday profile.,HR
+28,Quick question: How do I update my benefits?,Visit the employee benefits portal.,HR
+29,Comment améliorer les ventes ?,Analyze customer engagement.,Marketing
+30,¿Cómo presento mis gastos?,Use the expense portal.,Finance
+31,Quick question: How do I submit an invoice?,Upload it to the finance portal.,Finance
+32,Quick question: How can I request time off?,Submit a request in Workday.,HR
+33,Please tell me: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+34,Please tell me: How do I check my PTO balance?,Check your Workday profile.,HR
+35,I have a question: Who approves my vacation?,Your manager approves vacation requests.,HR
+36,Please tell me: How can I get reimbursed?,Submit an expense report.,Finance
+37,Can I carry over unused PTO?,Check the annual PTO policy.,HR
+38,I would like to know: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+39,¿Cómo presento mis gastos?,Use the expense portal.,Marketing
+40,What is the travel budget?,Review the corporate travel policy.,Finance
+41,I have a question: How do I report sick leave?,Notify your manager.,HR
+42,Please tell me: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+43,How do I measure customer retention?,Track repeat customer activity.,Marketing
+44,Could you explain: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+45,,Compare campaign returns against costs.,Marketing
+46,I would like to know: How do I update my benefits?,Visit the employee benefits portal.,HR
+47,Comment soumettre mes dépenses ?,Use the expense portal.,Finance
+48,I have a question: How can I get reimbursed?,Submit an expense report.,Finance
+49,Quick question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+50,I have a question: How do I update my benefits?,Visit the employee benefits portal.,HR
+51,I would like to know: How do I update my benefits?,Visit the employee benefits portal.,HR
+52,I would like to know: How do I track campaign performance?,Use the marketing dashboard.,Marketing
+53,Quick question: How do I submit an invoice?,Upload it to the finance portal.,Finance
+54,Please tell me: How do I measure customer retention?,Track repeat customer activity.,Marketing
+55,Quick question: What is the travel budget?,Review the corporate travel policy.,Finance
+56,Quick question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+57,Could you explain: How do I submit an invoice?,Upload it to the finance portal.,Finance
+58,I would like to know: How can I request time off?,Submit a request in Workday.,HR
+59,I have a question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+60,Could you explain: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+61,,Your authorized manager approves expenses.,Finance
+62,Could you explain: How do I update my benefits?,Visit the employee benefits portal.,HR
+63,Quick question: What is the parental leave policy?,Review the HR policy portal.,HR
+64,How do I measure customer retention?,Track repeat customer activity.,Marketing
+65,How do I request PTO?,Submit a request in Workday.,HR
+66,Quick question: What is the parental leave policy?,Review the HR policy portal.,
+67,I have a question: How do I submit an invoice?,Upload it to the finance portal.,Finance
+68,I have a question: How do I report sick leave?,Notify your manager.,HR
+69,Please tell me: How do I report sick leave?,Notify your manager.,HR
+70,Please tell me: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+71,How do I submit an invoice?,Upload it to the finance portal.,Finance
+72,Please tell me: How do I check my PTO balance?,Check your Workday profile.,HR
+73,I have a question: What is the parental leave policy?,Review the HR policy portal.,HR
+74,Please tell me: How do I submit expenses?,Use the expense management portal.,Finance
+75,Quick question: How can I get reimbursed?,Submit an expense report.,Finance
+76,Quick question: Who approves my vacation?,Your manager approves vacation requests.,HR
+77,What is customer segmentation?,Grouping customers by shared characteristics.,Marketing
+78,Could you explain: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+79,I would like to know: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+80,Quick question: What is the parental leave policy?,Review the HR policy portal.,HR
+81,Could you explain: How do I track campaign performance?,Use the marketing dashboard.,Marketing
+82,Quick question: What is the parental leave policy?,Review the HR policy portal.,HR
+83,Quick question: How do I report sick leave?,Notify your manager.,Finance
+84,How can I request time off?,Submit a request in Workday.,HR
+85,Quick question: How do I update my benefits?,Visit the employee benefits portal.,HR
+86,I would like to know: Who approves my vacation?,Your manager approves vacation requests.,HR
+87,Could you explain: What is the travel budget?,Review the corporate travel policy.,Finance
+88,How can I improve sales conversion?,Analyze customer engagement.,Marketing
+89,I have a question: How do I launch a campaign?,Use the campaign management platform.,Marketing
+90,Please tell me: How do I report sick leave?,Notify your manager.,HR
+91,How do I submit expenses?,Use the expense management portal.,Finance
+92,Quick question: How do I request a refund?,Contact the finance department.,Finance
+93,Quick question: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+94,I would like to know: How do I request a refund?,Contact the finance department.,Finance
+95,Quick question: How can I request time off?,Submit a request in Workday.,Marketing
+96,Quick question: What is the parental leave policy?,Review the HR policy portal.,HR
+97,How do I request PTO?,Submit a request in Workday.,HR
+98,Could you explain: How can I get reimbursed?,Submit an expense report.,Finance
+99,Please tell me: How do I measure customer retention?,Track repeat customer activity.,Marketing
+100,I have a question: Can I expense a hotel?,Follow the travel expense policy.,Finance
+101,I would like to know: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+102,Quick question: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+103,Comment demander des congés ?,Submit a request in Workday.,HR
+104,Please tell me: Who approves my vacation?,Your manager approves vacation requests.,HR
+105,Please tell me: How can I get reimbursed?,Submit an expense report.,Finance
+106,I have a question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+107,How do I submit an invoice?,Upload it to the finance portal.,Finance
+108,Quick question: How do I request PTO?,Submit a request in Workday.,HR
+109,Please tell me: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+110,Comment améliorer les ventes ?,Analyze customer engagement.,Marketing
+111,What is the meal allowance?,Check the expense policy.,Finance
+112,Who approves my vacation?,Your manager approves vacation requests.,HR
+113,I would like to know: How do I prioritize sales leads?,,Marketing
+114,Quick question: How do I track campaign performance?,Use the marketing dashboard.,Marketing
+115,How do I launch a campaign?,Use the campaign management platform.,Marketing
+116,Please tell me: How do I update my benefits?,Visit the employee benefits portal.,HR
+117,How do I submit expenses?,Use the expense management portal.,Finance
+118,Could you explain: How do I check my PTO balance?,Check your Workday profile.,HR
+119,I have a question: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+120,Could you explain: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+121,I would like to know: What is the travel budget?,Review the corporate travel policy.,Finance
+122,I have a question: How do I generate leads?,Use approved marketing campaigns.,Marketing
+123,How do I update my benefits?,Visit the employee benefits portal.,HR
+124,What is the parental leave policy?,Review the HR policy portal.,HR
+125,Please tell me: How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+126,Please tell me: How do I report sick leave?,Notify your manager.,HR
+127,Please tell me: How do I submit an invoice?,Upload it to the finance portal.,Finance
+128,Quick question: What is the parental leave policy?,Review the HR policy portal.,HR
+129,Quick question: How do I update my benefits?,Visit the employee benefits portal.,HR
+130,I would like to know: Can I expense a hotel?,Follow the travel expense policy.,Finance
+131,How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+132,I have a question: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+133,I would like to know: How do I check my PTO balance?,Check your Workday profile.,HR
+134,How do I request PTO?,Submit a request in Workday.,HR
+135,I have a question: What is the parental leave policy?,Review the HR policy portal.,HR
+136,How do I measure customer retention?,Track repeat customer activity.,Marketing
+137,Could you explain: How do I update my benefits?,Visit the employee benefits portal.,HR
+138,I would like to know: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+139,Could you explain: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+140,How can I request time off?,Submit a request in Workday.,HR
+141,I have a question: How do I check my PTO balance?,Check your Workday profile.,HR
+142,Please tell me: How do I submit expenses?,Use the expense management portal.,Finance
+143,Quick question: What is the meal allowance?,Check the expense policy.,Finance
+144,I would like to know: How can I request time off?,Submit a request in Workday.,HR
+145,I have a question: How can I get reimbursed?,Submit an expense report.,Finance
+146,¿Cómo solicito vacaciones?,Submit a request in Workday.,HR
+147,I have a question: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+148,Please tell me: Can I expense a hotel?,Follow the travel expense policy.,Finance
+149,Can I expense a hotel?,Follow the travel expense policy.,Finance
+150,Please tell me: How can I request time off?,Submit a request in Workday.,HR
+151,Please tell me: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+152,Please tell me: What is the travel budget?,Review the corporate travel policy.,Finance
+153,¿Cómo genero clientes potenciales?,Use marketing campaigns.,Marketing
+154,How do I request a refund?,Contact the finance department.,Finance
+155,Comment demander des congés ?,Submit a request in Workday.,HR
+156,Please tell me: Who approves my expenses?,Your authorized manager approves expenses.,Marketing
+157,Could you explain: How do I track campaign performance?,Use the marketing dashboard.,Marketing
+158,Could you explain: How can I get reimbursed?,Submit an expense report.,Finance
+159,How do I prioritize sales leads?,,Marketing
+160,Quick question: How do I update my benefits?,Visit the employee benefits portal.,HR
+161,Please tell me: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+162,Please tell me: How do I generate leads?,Use approved marketing campaigns.,Marketing
+163,Quick question: What is the travel budget?,Review the corporate travel policy.,Finance
+164,Please tell me: What is the parental leave policy?,Review the HR policy portal.,HR
+165,I have a question: What is the parental leave policy?,Review the HR policy portal.,HR
+166,Could you explain: How do I report sick leave?,Notify your manager.,HR
+167,I would like to know: How do I report sick leave?,Notify your manager.,HR
+168,Please tell me: What is the parental leave policy?,Review the HR policy portal.,HR
+169,Quick question: How do I request a refund?,Contact the finance department.,Finance
+170,I have a question: How do I track campaign performance?,Use the marketing dashboard.,Marketing
+171,Could you explain: How can I request time off?,Submit a request in Workday.,HR
+172,How do I check my PTO balance?,Check your Workday profile.,HR
+173,I have a question: How do I report sick leave?,Notify your manager.,HR
+174,Could you explain: What is the meal allowance?,Check the expense policy.,Finance
+175,I would like to know: How do I check my PTO balance?,Check your Workday profile.,HR
+176,How do I update my benefits?,Visit the employee benefits portal.,HR
+177,Please tell me: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+178,Quick question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+179,I have a question: How do I measure customer retention?,Track repeat customer activity.,Marketing
+180,What is the parental leave policy?,Review the HR policy portal.,HR
+181,Please tell me: What is the parental leave policy?,Review the HR policy portal.,HR
+182,I would like to know: How can I request time off?,Submit a request in Workday.,HR
+183,I would like to know: Who approves my vacation?,Your manager approves vacation requests.,HR
+184,,Review the corporate travel policy.,Finance
+185,I would like to know: How can I get reimbursed?,Submit an expense report.,Finance
+186,I would like to know: What is the travel budget?,Review the corporate travel policy.,Finance
+187,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+188,I have a question: Can I expense a hotel?,Follow the travel expense policy.,Finance
+189,Comment soumettre mes dépenses ?,Use the expense portal.,Finance
+190,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+191,¿Cómo presento mis gastos?,Use the expense portal.,Finance
+192,Please tell me: How do I submit an invoice?,Upload it to the finance portal.,Finance
+193,Quick question: What is the meal allowance?,Check the expense policy.,Finance
+194,I have a question: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+195,I have a question: How do I submit an invoice?,Upload it to the finance portal.,Finance
+196,Could you explain: What is the travel budget?,Review the corporate travel policy.,Finance
+197,Quick question: What is the parental leave policy?,Review the HR policy portal.,HR
+198,Can I expense a hotel?,Follow the travel expense policy.,Finance
+199,Quick question: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+200,I would like to know: How do I measure customer retention?,Track repeat customer activity.,Marketing
+201,Please tell me: How do I submit an invoice?,Upload it to the finance portal.,Finance
+202,Could you explain: How do I submit expenses?,Use the expense management portal.,Finance
+203,Please tell me: What is the travel budget?,,Finance
+204,How can I request time off?,Submit a request in Workday.,HR
+205,How do I report sick leave?,Notify your manager.,HR
+206,How do I request PTO?,Submit a request in Workday.,HR
+207,I would like to know: How do I measure customer retention?,Track repeat customer activity.,Marketing
+208,¿Cómo presento mis gastos?,Use the expense portal.,Finance
+209,Please tell me: How do I check my PTO balance?,Check your Workday profile.,HR
+210,I would like to know: How do I report sick leave?,Notify your manager.,HR
+211,I would like to know: How do I report sick leave?,Notify your manager.,HR
+212,Quick question: How do I report sick leave?,Notify your manager.,HR
+213,Comment demander des congés ?,Submit a request in Workday.,HR
+214,Please tell me: How do I launch a campaign?,Use the campaign management platform.,Marketing
+215,Could you explain: Who approves my vacation?,Your manager approves vacation requests.,HR
+216,,Check the expense policy.,Finance
+217,I would like to know: What is the travel budget?,Review the corporate travel policy.,Finance
+218,I have a question: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+219,¿Cómo solicito vacaciones?,Submit a request in Workday.,HR
+220,Quick question: What is the meal allowance?,Check the expense policy.,Finance
+221,Please tell me: How do I report sick leave?,Notify your manager.,HR
+222,Who approves my vacation?,Your manager approves vacation requests.,HR
+223,,Review the corporate travel policy.,Finance
+224,I have a question: How can I get reimbursed?,Submit an expense report.,Finance
+225,I have a question: What is the parental leave policy?,Review the HR policy portal.,HR
+226,I have a question: How can I get reimbursed?,Submit an expense report.,Finance
+227,What is the parental leave policy?,Review the HR policy portal.,HR
+228,How do I check my PTO balance?,Check your Workday profile.,HR
+229,¿Cómo genero clientes potenciales?,Use marketing campaigns.,Marketing
+230,Quick question: How do I generate leads?,Use approved marketing campaigns.,Marketing
+231,Please tell me: How do I submit an invoice?,Upload it to the finance portal.,Finance
+232,I have a question: How can I get reimbursed?,Submit an expense report.,Finance
+233,I would like to know: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+234,I have a question: How do I report sick leave?,Notify your manager.,HR
+235,How do I submit expenses?,Use the expense management portal.,Finance
+236,I would like to know: How do I request a refund?,Contact the finance department.,Finance
+237,I would like to know: How do I submit an invoice?,Upload it to the finance portal.,Finance
+238,How do I measure customer retention?,Track repeat customer activity.,Marketing
+239,Quick question: How can I request time off?,Submit a request in Workday.,HR
+240,Quick question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+241,How do I request PTO?,Submit a request in Workday.,HR
+242,Quick question: How do I submit an invoice?,Upload it to the finance portal.,Finance
+243,Could you explain: How do I check my PTO balance?,Check your Workday profile.,HR
+244,I have a question: Who approves my vacation?,Your manager approves vacation requests.,HR
+245,How do I launch a campaign?,Use the campaign management platform.,Marketing
+246,Quick question: How do I track campaign performance?,Use the marketing dashboard.,Marketing
+247,How do I request PTO?,Submit a request in Workday.,HR
+248,I would like to know: How do I report sick leave?,Notify your manager.,HR
+249,Please tell me: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+250,What is the meal allowance?,Check the expense policy.,Finance
+251,I have a question: How do I request PTO?,Submit a request in Workday.,HR
+252,I would like to know: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+253,Who approves my vacation?,Your manager approves vacation requests.,HR
+254,I would like to know: How do I check my PTO balance?,Check your Workday profile.,HR
+255,Could you explain: How do I submit an invoice?,Upload it to the finance portal.,Finance
+256,How do I request a refund?,Contact the finance department.,Finance
+257,How do I update my benefits?,Visit the employee benefits portal.,HR
+258,¿Cómo genero clientes potenciales?,Use marketing campaigns.,Marketing
+259,Comment soumettre mes dépenses ?,Use the expense portal.,Finance
+260,Please tell me: How do I report sick leave?,Notify your manager.,HR
+261,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+262,Could you explain: What is the parental leave policy?,Review the HR policy portal.,HR
+263,Could you explain: How do I check my PTO balance?,,HR
+264,Could you explain: How do I submit an invoice?,Upload it to the finance portal.,Finance
+265,Please tell me: How can I get reimbursed?,Submit an expense report.,Finance
+266,How can I improve sales conversion?,Analyze customer engagement.,Marketing
+267,I have a question: How can I request time off?,Submit a request in Workday.,HR
+268,Who approves my vacation?,Your manager approves vacation requests.,HR
+269,I have a question: How do I request PTO?,Submit a request in Workday.,HR
+270,How do I measure customer retention?,Track repeat customer activity.,Marketing
+271,Please tell me: Can I expense a hotel?,Follow the travel expense policy.,Finance
+272,Please tell me: What is the travel budget?,Review the corporate travel policy.,Finance
+273,Comment soumettre mes dépenses ?,Use the expense portal.,Finance
+274,I have a question: What is the travel budget?,Review the corporate travel policy.,Finance
+275,How do I submit expenses?,Use the expense management portal.,Finance
+276,How do I update my benefits?,Visit the employee benefits portal.,HR
+277,Could you explain: What is the travel budget?,Review the corporate travel policy.,Finance
+278,I have a question: Can I expense a hotel?,Follow the travel expense policy.,Finance
+279,Quick question: How do I submit expenses?,Use the expense management portal.,Finance
+280,Could you explain: What is the meal allowance?,Check the expense policy.,Finance
+281,Could you explain: How do I update my benefits?,Visit the employee benefits portal.,HR
+282,Please tell me: How do I launch a campaign?,Use the campaign management platform.,Marketing
+283,I would like to know: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+284,I have a question: How do I request PTO?,Contact your department directly.,HR
+285,Quick question: How do I measure customer retention?,Track repeat customer activity.,Marketing
+286,How do I measure customer retention?,Track repeat customer activity.,Marketing
+287,,Contact the finance department.,Finance
+288,Could you explain: How do I request PTO?,Submit a request in Workday.,HR
+289,I would like to know: Who approves my vacation?,Your manager approves vacation requests.,HR
+290,¿Cómo presento mis gastos?,Use the expense portal.,Finance
+291,Comment demander des congés ?,Submit a request in Workday.,HR
+292,I have a question: How do I generate leads?,Use approved marketing campaigns.,Marketing
+293,I would like to know: How do I report sick leave?,Notify your manager.,
+294,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+295,I have a question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+296,What is the parental leave policy?,Review the HR policy portal.,HR
+297,¿Cómo presento mis gastos?,Use the expense portal.,Finance
+298,Please tell me: How do I check my PTO balance?,Check your Workday profile.,HR
+299,Quick question: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+300,Quick question: Who approves my vacation?,Your manager approves vacation requests.,HR
+301,Quick question: How do I update my benefits?,Visit the employee benefits portal.,HR
+302,I have a question: What is the meal allowance?,Check the expense policy.,Finance
+303,Could you explain: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+304,I would like to know: How can I get reimbursed?,Submit an expense report.,Finance
+305,I would like to know: How do I launch a campaign?,Use the campaign management platform.,Marketing
+306,Comment demander des congés ?,Submit a request in Workday.,HR
+307,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+308,Quick question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+309,Comment soumettre mes dépenses ?,Use the expense portal.,Finance
+310,Quick question: Who approves my vacation?,Your manager approves vacation requests.,HR
+311,I have a question: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+312,Quick question: What is the travel budget?,Review the corporate travel policy.,Finance
+313,Quick question: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+314,Please tell me: What is the travel budget?,Review the corporate travel policy.,Finance
+315,Can I expense a hotel?,Follow the travel expense policy.,Finance
+316,Please tell me: How do I update my benefits?,Visit the employee benefits portal.,HR
+317,Could you explain: Can I expense a hotel?,Follow the travel expense policy.,Finance
+318,Please tell me: Who approves my vacation?,Your manager approves vacation requests.,HR
+319,I would like to know: How do I request a refund?,Contact the finance department.,
+320,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+321,Please tell me: What is the parental leave policy?,Review the HR policy portal.,HR
+322,I have a question: Who approves my vacation?,Your manager approves vacation requests.,HR
+323,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+324,Could you explain: How can I get reimbursed?,Submit an expense report.,Finance
+325,I have a question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+326,Could you explain: What is the meal allowance?,Contact your department directly.,Finance
+327,I would like to know: How do I launch a campaign?,Use the campaign management platform.,Marketing
+328,I would like to know: How do I report sick leave?,Notify your manager.,HR
+329,Please tell me: What is customer segmentation?,Grouping customers by shared characteristics.,HR
+330,Could you explain: Can I expense a hotel?,Contact your department directly.,Finance
+331,What is the travel budget?,Review the corporate travel policy.,Finance
+332,How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+333,Could you explain: How do I generate leads?,Use approved marketing campaigns.,Marketing
+334,Quick question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+335,Quick question: How do I submit expenses?,Use the expense management portal.,Finance
+336,I would like to know: How do I submit an invoice?,Upload it to the finance portal.,Finance
+337,I would like to know: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+338,I would like to know: What is the meal allowance?,Check the expense policy.,Finance
+339,How do I launch a campaign?,Use the campaign management platform.,Marketing
+340,I have a question: What is the travel budget?,Review the corporate travel policy.,Finance
+341,Who approves my expenses?,Your authorized manager approves expenses.,Finance
+342,Could you explain: How do I update my benefits?,Visit the employee benefits portal.,HR
+343,,Notify your manager.,HR
+344,Please tell me: Who approves my vacation?,Your manager approves vacation requests.,HR
+345,Could you explain: How can I request time off?,Submit a request in Workday.,HR
+346,I have a question: How can I request time off?,Submit a request in Workday.,HR
+347,I would like to know: How do I report sick leave?,Notify your manager.,HR
+348,Comment améliorer les ventes ?,Analyze customer engagement.,Marketing
+349,Please tell me: How do I update my benefits?,Visit the employee benefits portal.,HR
+350,¿Cómo presento mis gastos?,Use the expense portal.,Finance
+351,Quick question: How do I request a refund?,Contact the finance department.,Finance
+352,I would like to know: What is the meal allowance?,Contact your department directly.,Finance
+353,What is the parental leave policy?,Review the HR policy portal.,HR
+354,I have a question: Who approves my vacation?,Your manager approves vacation requests.,HR
+355,Who approves my vacation?,Your manager approves vacation requests.,HR
+356,How do I submit an invoice?,Upload it to the finance portal.,Finance
+357,I have a question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+358,Could you explain: What is the travel budget?,Review the corporate travel policy.,Marketing
+359,I would like to know: How do I request PTO?,Submit a request in Workday.,HR
+360,I have a question: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+361,How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+362,What is the parental leave policy?,Review the HR policy portal.,HR
+363,I would like to know: What is customer segmentation?,Grouping customers by shared characteristics.,
+364,I would like to know: How can I request time off?,Submit a request in Workday.,HR
+365,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+366,Quick question: How do I request a refund?,Contact the finance department.,Finance
+367,Could you explain: What is the parental leave policy?,Review the HR policy portal.,HR
+368,Please tell me: How do I request PTO?,Submit a request in Workday.,HR
+369,Please tell me: How do I track campaign performance?,Use the marketing dashboard.,Marketing
+370,Could you explain: Who approves my vacation?,Your manager approves vacation requests.,HR
+371,I have a question: How do I update my benefits?,Visit the employee benefits portal.,HR
+372,Quick question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+373,Quick question: How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+374,Could you explain: What is the parental leave policy?,Review the HR policy portal.,HR
+375,Can I carry over unused PTO?,Check the annual PTO policy.,HR
+376,Who approves my vacation?,Your manager approves vacation requests.,HR
+377,Quick question: Can I expense a hotel?,Follow the travel expense policy.,Finance
+378,How do I submit expenses?,Use the expense management portal.,Finance
+379,¿Cómo genero clientes potenciales?,Use marketing campaigns.,Marketing
+380,Quick question: How can I request time off?,Submit a request in Workday.,Finance
+381,Can I carry over unused PTO?,Check the annual PTO policy.,HR
+382,I have a question: How do I request a refund?,Contact the finance department.,
+383,Quick question: What is the meal allowance?,Check the expense policy.,Finance
+384,Please tell me: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+385,I would like to know: Can I expense a hotel?,Follow the travel expense policy.,Finance
+386,¿Cómo presento mis gastos?,Use the expense portal.,Finance
+387,Quick question: How do I track campaign performance?,Use the marketing dashboard.,Marketing
+388,I would like to know: How do I report sick leave?,Notify your manager.,HR
+389,Could you explain: What is the travel budget?,Review the corporate travel policy.,Finance
+390,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+391,Could you explain: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+392,I have a question: How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+393,Could you explain: How do I request a refund?,Contact the finance department.,Finance
+394,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+395,I have a question: How do I track campaign performance?,Use the marketing dashboard.,Marketing
+396,I would like to know: How can I request time off?,Submit a request in Workday.,HR
+397,Could you explain: How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+398,How do I request PTO?,Submit a request in Workday.,HR
+399,Quick question: How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+400,Could you explain: What is the travel budget?,Review the corporate travel policy.,Finance
+401,Please tell me: How do I request PTO?,Submit a request in Workday.,HR
+402,Quick question: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+403,I have a question: How can I request time off?,Submit a request in Workday.,HR
+404,How do I report sick leave?,Notify your manager.,HR
+405,How can I request time off?,Submit a request in Workday.,HR
+406,I have a question: How do I submit an invoice?,Upload it to the finance portal.,Finance
+407,Comment demander des congés ?,Submit a request in Workday.,HR
+408,Please tell me: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+409,I would like to know: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+410,I have a question: How do I request a refund?,Contact the finance department.,Finance
+411,Could you explain: How do I generate leads?,Use approved marketing campaigns.,Marketing
+412,Comment demander des congés ?,Submit a request in Workday.,HR
+413,I would like to know: Can I expense a hotel?,Follow the travel expense policy.,Finance
+414,Please tell me: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+415,I would like to know: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+416,I have a question: What is the meal allowance?,Check the expense policy.,Finance
+417,How do I request PTO?,Submit a request in Workday.,HR
+418,How do I update my benefits?,Visit the employee benefits portal.,HR
+419,I would like to know: How can I request time off?,Submit a request in Workday.,HR
+420,I have a question: What is the travel budget?,Review the corporate travel policy.,Finance
+421,Please tell me: How do I update my benefits?,Visit the employee benefits portal.,HR
+422,I have a question: What is customer segmentation?,Grouping customers by shared characteristics.,Marketing
+423,Quick question: How do I update my benefits?,Visit the employee benefits portal.,HR
+424,I have a question: How do I report sick leave?,Notify your manager.,HR
+425,I have a question: How do I update my benefits?,Visit the employee benefits portal.,HR
+426,Quick question: How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+427,Who approves my expenses?,Your authorized manager approves expenses.,Finance
+428,Quick question: How do I submit an invoice?,Upload it to the finance portal.,Finance
+429,Please tell me: How do I track campaign performance?,Use the marketing dashboard.,Marketing
+430,Quick question: How do I request PTO?,Submit a request in Workday.,HR
+431,I have a question: How do I update my benefits?,Visit the employee benefits portal.,HR
+432,How do I report sick leave?,Notify your manager.,HR
+433,Please tell me: How do I submit an invoice?,Upload it to the finance portal.,Finance
+434,Could you explain: What is customer segmentation?,Grouping customers by shared characteristics.,Marketing
+435,I would like to know: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+436,Could you explain: How can I get reimbursed?,Submit an expense report.,Finance
+437,Please tell me: What is the parental leave policy?,Review the HR policy portal.,HR
+438,How do I check my PTO balance?,Check your Workday profile.,HR
+439,Could you explain: Can I expense a hotel?,Follow the travel expense policy.,Finance
+440,I have a question: How do I update my benefits?,Visit the employee benefits portal.,HR
+441,Could you explain: How do I report sick leave?,Notify your manager.,HR
+442,Could you explain: How do I update my benefits?,Visit the employee benefits portal.,HR
+443,I have a question: How do I request a refund?,Contact the finance department.,Finance
+444,Please tell me: How can I get reimbursed?,Submit an expense report.,Finance
+445,,Submit a request in Workday.,HR
+446,I have a question: How can I request time off?,Submit a request in Workday.,HR
+447,I have a question: How do I report sick leave?,Notify your manager.,HR
+448,I would like to know: How do I request PTO?,Submit a request in Workday.,HR
+449,Quick question: What is the travel budget?,Review the corporate travel policy.,Finance
+450,Please tell me: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+451,Please tell me: How can I get reimbursed?,Submit an expense report.,Finance
+452,Please tell me: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+453,I have a question: How do I report sick leave?,Notify your manager.,HR
+454,I have a question: How do I request a refund?,Contact the finance department.,Finance
+455,Can I carry over unused PTO?,Check the annual PTO policy.,HR
+456,I have a question: How do I submit an invoice?,Upload it to the finance portal.,Finance
+457,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+458,I would like to know: How do I track campaign performance?,Use the marketing dashboard.,Marketing
+459,Can I carry over unused PTO?,Check the annual PTO policy.,HR
+460,I would like to know: Can I carry over unused PTO?,Check the annual PTO policy.,Finance
+461,Please tell me: What is customer segmentation?,Grouping customers by shared characteristics.,Marketing
+462,Could you explain: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+463,I would like to know: Who approves my vacation?,Your manager approves vacation requests.,HR
+464,Quick question: How do I submit an invoice?,Upload it to the finance portal.,Finance
+465,Please tell me: How do I submit expenses?,Use the expense management portal.,Finance
+466,Please tell me: Can I expense a hotel?,Follow the travel expense policy.,Finance
+467,I would like to know: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+468,Quick question: How do I update my benefits?,Visit the employee benefits portal.,HR
+469,How do I request a refund?,Contact the finance department.,Finance
+470,Could you explain: How can I get reimbursed?,Submit an expense report.,Finance
+471,Could you explain: What is the travel budget?,Review the corporate travel policy.,Finance
+472,I would like to know: What is the meal allowance?,Check the expense policy.,Finance
+473,Comment soumettre mes dépenses ?,Use the expense portal.,Finance
+474,I would like to know: Can I expense a hotel?,Follow the travel expense policy.,Finance
+475,I have a question: How do I update my benefits?,Visit the employee benefits portal.,HR
+476,I have a question: How do I request a refund?,Contact the finance department.,Finance
+477,Comment demander des congés ?,,HR
+478,¿Cómo presento mis gastos?,Use the expense portal.,Finance
+479,Quick question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+480,Quick question: What is the parental leave policy?,Review the HR policy portal.,HR
+481,,Review the HR policy portal.,HR
+482,How can I get reimbursed?,Submit an expense report.,Finance
+483,How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+484,I have a question: What is the meal allowance?,Check the expense policy.,Finance
+485,I have a question: How can I request time off?,Submit a request in Workday.,HR
+486,Please tell me: Who approves my vacation?,Your manager approves vacation requests.,HR
+487,Quick question: How can I get reimbursed?,Submit an expense report.,Finance
+488,Please tell me: Who approves my expenses?,Your authorized manager approves expenses.,
+489,I would like to know: What is the travel budget?,Review the corporate travel policy.,Finance
+490,Quick question: How do I submit expenses?,Use the expense management portal.,Finance
+491,I would like to know: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+492,Please tell me: How do I submit an invoice?,Upload it to the finance portal.,Finance
+493,Please tell me: What is the meal allowance?,Check the expense policy.,Finance
+494,Quick question: How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+495,How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+496,Could you explain: What is the travel budget?,Review the corporate travel policy.,Finance
+497,I would like to know: How do I submit an invoice?,Upload it to the finance portal.,Finance
+498,Quick question: Can I expense a hotel?,Follow the travel expense policy.,Finance
+499,I have a question: How do I submit expenses?,Use the expense management portal.,Finance
+500,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+501,Could you explain: What is the meal allowance?,Check the expense policy.,Finance
+502,Could you explain: How do I report sick leave?,Notify your manager.,HR
+503,I have a question: How do I update my benefits?,Visit the employee benefits portal.,HR
+504,¿Cómo solicito vacaciones?,Submit a request in Workday.,HR
+505,I have a question: How do I submit expenses?,Use the expense management portal.,Finance
+506,I would like to know: How do I update my benefits?,Visit the employee benefits portal.,HR
+507,Please tell me: How do I submit expenses?,Use the expense management portal.,Finance
+508,Please tell me: What is the travel budget?,Review the corporate travel policy.,Finance
+509,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+510,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+511,Who approves my expenses?,Your authorized manager approves expenses.,Finance
+512,Can I expense a hotel?,Follow the travel expense policy.,Finance
+513,Who approves my expenses?,Your authorized manager approves expenses.,Finance
+514,How can I request time off?,Submit a request in Workday.,HR
+515,Could you explain: How can I get reimbursed?,Submit an expense report.,Finance
+516,What is the parental leave policy?,Review the HR policy portal.,HR
+517,Who approves my vacation?,Your manager approves vacation requests.,HR
+518,Could you explain: How do I report sick leave?,Notify your manager.,HR
+519,I would like to know: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+520,Quick question: How do I submit an invoice?,Upload it to the finance portal.,Finance
+521,Can I expense a hotel?,Follow the travel expense policy.,Finance
+522,Could you explain: Can I expense a hotel?,Follow the travel expense policy.,Finance
+523,Could you explain: How can I get reimbursed?,Submit an expense report.,Finance
+524,I have a question: How do I update my benefits?,Visit the employee benefits portal.,HR
+525,Could you explain: What is the travel budget?,Review the corporate travel policy.,Finance
+526,,Notify your manager.,HR
+527,Could you explain: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+528,What is the travel budget?,Review the corporate travel policy.,Finance
+529,I would like to know: How do I report sick leave?,Notify your manager.,HR
+530,How can I improve sales conversion?,Analyze customer engagement.,Marketing
+531,I would like to know: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+532,How do I update my benefits?,Visit the employee benefits portal.,HR
+533,I have a question: What is the meal allowance?,Check the expense policy.,Finance
+534,Could you explain: How do I measure customer retention?,Track repeat customer activity.,Finance
+535,I would like to know: How do I report sick leave?,Notify your manager.,HR
+536,Please tell me: How do I submit expenses?,Use the expense management portal.,Finance
+537,Could you explain: Who approves my vacation?,Your manager approves vacation requests.,HR
+538,Please tell me: What is the parental leave policy?,Review the HR policy portal.,HR
+539,Could you explain: How do I launch a campaign?,Use the campaign management platform.,Marketing
+540,Could you explain: How do I check my PTO balance?,Check your Workday profile.,HR
+541,I would like to know: How do I report sick leave?,Notify your manager.,HR
+542,Can I carry over unused PTO?,Check the annual PTO policy.,HR
+543,How do I submit an invoice?,Upload it to the finance portal.,Finance
+544,I would like to know: How do I check my PTO balance?,Check your Workday profile.,HR
+545,I have a question: How do I report sick leave?,Notify your manager.,HR
+546,¿Cómo solicito vacaciones?,Submit a request in Workday.,HR
+547,I would like to know: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+548,Could you explain: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+549,I have a question: How do I report sick leave?,Contact your department directly.,Finance
+550,Could you explain: Who approves my vacation?,Your manager approves vacation requests.,HR
+551,Quick question: Who approves my vacation?,Your manager approves vacation requests.,HR
+552,I have a question: How can I request time off?,Submit a request in Workday.,HR
+553,How do I check my PTO balance?,Check your Workday profile.,HR
+554,I have a question: Who approves my vacation?,Your manager approves vacation requests.,HR
+555,Quick question: Can I carry over unused PTO?,Check the annual PTO policy.,
+556,¿Cómo presento mis gastos?,Use the expense portal.,Finance
+557,Could you explain: How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+558,I have a question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+559,How do I request PTO?,Submit a request in Workday.,HR
+560,I have a question: How do I submit expenses?,Use the expense management portal.,Finance
+561,Could you explain: How do I check my PTO balance?,Check your Workday profile.,HR
+562,I would like to know: How can I request time off?,Submit a request in Workday.,HR
+563,Can I carry over unused PTO?,,HR
+564,I have a question: How do I request a refund?,Contact the finance department.,Finance
+565,Quick question: Who approves my vacation?,Your manager approves vacation requests.,HR
+566,Please tell me: Who approves my vacation?,Your manager approves vacation requests.,HR
+567,Quick question: Who approves my vacation?,Your manager approves vacation requests.,HR
+568,Quick question: What is customer segmentation?,Grouping customers by shared characteristics.,Marketing
+569,Can I carry over unused PTO?,Check the annual PTO policy.,HR
+570,Please tell me: How do I report sick leave?,Notify your manager.,HR
+571,Quick question: Who approves my expenses?,Your authorized manager approves expenses.,
+572,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+573,I have a question: How do I generate leads?,Use approved marketing campaigns.,Marketing
+574,Quick question: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+575,I have a question: Can I expense a hotel?,Follow the travel expense policy.,Finance
+576,¿Cómo presento mis gastos?,Use the expense portal.,Finance
+577,Please tell me: How do I check my PTO balance?,Check your Workday profile.,HR
+578,I have a question: Can I expense a hotel?,Follow the travel expense policy.,Finance
+579,How do I submit expenses?,Use the expense management portal.,Finance
+580,Please tell me: What is the travel budget?,Review the corporate travel policy.,Finance
+581,I have a question: What is the meal allowance?,Check the expense policy.,Finance
+582,Quick question: Who approves my vacation?,Your manager approves vacation requests.,HR
+583,I have a question: Can I expense a hotel?,Follow the travel expense policy.,Finance
+584,Please tell me: How do I submit expenses?,Use the expense management portal.,Finance
+585,Could you explain: What is the parental leave policy?,Review the HR policy portal.,HR
+586,Quick question: How can I get reimbursed?,Submit an expense report.,Finance
+587,I would like to know: How do I update my benefits?,Visit the employee benefits portal.,HR
+588,I would like to know: How do I check my PTO balance?,Check your Workday profile.,HR
+589,Quick question: How do I submit an invoice?,Upload it to the finance portal.,Finance
+590,I have a question: How do I generate leads?,Use approved marketing campaigns.,Marketing
+591,Could you explain: How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+592,How do I request a refund?,Contact the finance department.,Finance
+593,I would like to know: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+594,Could you explain: How do I report sick leave?,Notify your manager.,HR
+595,Quick question: How do I track campaign performance?,Use the marketing dashboard.,Marketing
+596,Could you explain: How can I get reimbursed?,Submit an expense report.,Finance
+597,,Check your Workday profile.,HR
+598,Please tell me: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+599,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+600,Please tell me: How do I request PTO?,Submit a request in Workday.,HR
+601,Could you explain: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+602,I would like to know: How can I request time off?,Submit a request in Workday.,HR
+603,Please tell me: How do I submit an invoice?,Upload it to the finance portal.,Finance
+604,Quick question: How do I submit an invoice?,Upload it to the finance portal.,
+605,I have a question: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+606,Please tell me: How do I submit expenses?,Use the expense management portal.,Finance
+607,How do I measure customer retention?,Track repeat customer activity.,Marketing
+608,I would like to know: How do I generate leads?,Use approved marketing campaigns.,Marketing
+609,Please tell me: Can I expense a hotel?,Follow the travel expense policy.,Finance
+610,I have a question: How do I report sick leave?,Notify your manager.,HR
+611,Quick question: How do I update my benefits?,Visit the employee benefits portal.,HR
+612,Please tell me: What is the meal allowance?,Check the expense policy.,Finance
+613,I have a question: How do I request a refund?,Contact the finance department.,Finance
+614,I have a question: How can I get reimbursed?,Submit an expense report.,Finance
+615,Quick question: How do I request PTO?,Submit a request in Workday.,HR
+616,How do I check my PTO balance?,Check your Workday profile.,HR
+617,Could you explain: How do I request PTO?,Submit a request in Workday.,HR
+618,Please tell me: How do I update my benefits?,Visit the employee benefits portal.,HR
+619,I have a question: What is the meal allowance?,Check the expense policy.,Finance
+620,I have a question: How do I generate leads?,Use approved marketing campaigns.,Marketing
+621,¿Cómo presento mis gastos?,Use the expense portal.,Finance
+622,How do I request PTO?,Submit a request in Workday.,HR
+623,I would like to know: How do I check my PTO balance?,Check your Workday profile.,HR
+624,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+625,How do I submit an invoice?,Upload it to the finance portal.,Finance
+626,Quick question: How can I get reimbursed?,Submit an expense report.,Finance
+627,How can I request time off?,Submit a request in Workday.,HR
+628,Quick question: What is the meal allowance?,Check the expense policy.,Finance
+629,¿Cómo genero clientes potenciales?,,Marketing
+630,Could you explain: Who approves my vacation?,Your manager approves vacation requests.,HR
+631,I have a question: Can I expense a hotel?,Follow the travel expense policy.,Finance
+632,Could you explain: What is the parental leave policy?,Review the HR policy portal.,HR
+633,Quick question: How do I generate leads?,,Marketing
+634,What is the meal allowance?,Check the expense policy.,
+635,How do I measure customer retention?,Track repeat customer activity.,Marketing
+636,Could you explain: What is the meal allowance?,Check the expense policy.,Finance
+637,I have a question: Who approves my vacation?,Your manager approves vacation requests.,HR
+638,Could you explain: How can I request time off?,Submit a request in Workday.,HR
+639,Could you explain: What is the parental leave policy?,Review the HR policy portal.,HR
+640,Could you explain: What is the parental leave policy?,Review the HR policy portal.,HR
+641,What is the meal allowance?,Check the expense policy.,Finance
+642,Could you explain: Can I expense a hotel?,Follow the travel expense policy.,Finance
+643,Quick question: How do I request PTO?,Submit a request in Workday.,HR
+644,Quick question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+645,I have a question: What is the meal allowance?,Check the expense policy.,Finance
+646,I would like to know: How do I submit an invoice?,Upload it to the finance portal.,Finance
+647,Quick question: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+648,Could you explain: How do I update my benefits?,Visit the employee benefits portal.,HR
+649,I would like to know: What is the meal allowance?,Check the expense policy.,Finance
+650,Please tell me: How do I request a refund?,Contact the finance department.,Finance
+651,I have a question: How do I request PTO?,Submit a request in Workday.,HR
+652,I have a question: What is the parental leave policy?,Review the HR policy portal.,HR
+653,Could you explain: How do I report sick leave?,Notify your manager.,HR
+654,Please tell me: What is the meal allowance?,Check the expense policy.,Finance
+655,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+656,I would like to know: How can I get reimbursed?,Submit an expense report.,Finance
+657,Could you explain: How can I request time off?,Contact your department directly.,HR
+658,How do I submit an invoice?,Upload it to the finance portal.,Finance
+659,Could you explain: Can I expense a hotel?,Follow the travel expense policy.,Finance
+660,Comment améliorer les ventes ?,Analyze customer engagement.,Marketing
+661,Please tell me: Who approves my vacation?,Your manager approves vacation requests.,HR
+662,I would like to know: How can I get reimbursed?,Submit an expense report.,Finance
+663,Quick question: Who approves my vacation?,Your manager approves vacation requests.,HR
+664,Please tell me: How do I report sick leave?,Notify your manager.,HR
+665,Quick question: How can I request time off?,Submit a request in Workday.,HR
+666,I would like to know: How can I get reimbursed?,Submit an expense report.,Finance
+667,I would like to know: How can I request time off?,Submit a request in Workday.,HR
+668,I would like to know: How do I submit an invoice?,Upload it to the finance portal.,Finance
+669,Quick question: Who approves my expenses?,,Finance
+670,I have a question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+671,I would like to know: How do I request a refund?,Contact the finance department.,Finance
+672,,Review the corporate travel policy.,Finance
+673,Could you explain: Who approves my vacation?,Your manager approves vacation requests.,HR
+674,I have a question: What is the travel budget?,Review the corporate travel policy.,Finance
+675,Could you explain: How do I track campaign performance?,Use the marketing dashboard.,Marketing
+676,Quick question: What is customer segmentation?,Grouping customers by shared characteristics.,Marketing
+677,Quick question: What is customer segmentation?,Grouping customers by shared characteristics.,Marketing
+678,How do I check my PTO balance?,Check your Workday profile.,HR
+679,¿Cómo solicito vacaciones?,Submit a request in Workday.,HR
+680,How do I update my benefits?,Visit the employee benefits portal.,HR
+681,Quick question: How do I update my benefits?,Visit the employee benefits portal.,HR
+682,Please tell me: How can I get reimbursed?,Submit an expense report.,Finance
+683,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+684,Please tell me: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+685,Quick question: How do I submit expenses?,Use the expense management portal.,Finance
+686,I have a question: What is the parental leave policy?,Review the HR policy portal.,HR
+687,How do I submit an invoice?,Upload it to the finance portal.,Finance
+688,Please tell me: How do I request a refund?,Contact the finance department.,Finance
+689,I have a question: How do I submit expenses?,Use the expense management portal.,
+690,Could you explain: How do I report sick leave?,Notify your manager.,HR
+691,Please tell me: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+692,I have a question: How can I request time off?,Submit a request in Workday.,HR
+693,Could you explain: How do I submit an invoice?,Upload it to the finance portal.,Finance
+694,Please tell me: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+695,How do I request a refund?,Contact the finance department.,Finance
+696,Could you explain: What is the travel budget?,Review the corporate travel policy.,Finance
+697,Please tell me: How do I submit expenses?,Use the expense management portal.,Finance
+698,How do I check my PTO balance?,Check your Workday profile.,HR
+699,How can I request time off?,Submit a request in Workday.,HR
+700,How do I update my benefits?,Visit the employee benefits portal.,HR
+701,Could you explain: How do I request PTO?,Submit a request in Workday.,HR
+702,Please tell me: How do I request PTO?,Submit a request in Workday.,HR
+703,Could you explain: How do I report sick leave?,Notify your manager.,HR
+704,I would like to know: How can I request time off?,Submit a request in Workday.,HR
+705,I have a question: How do I check my PTO balance?,Check your Workday profile.,
+706,Please tell me: How do I report sick leave?,Notify your manager.,HR
+707,Could you explain: How do I update my benefits?,Visit the employee benefits portal.,HR
+708,I would like to know: How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+709,,Contact the finance department.,Finance
+710,Comment améliorer les ventes ?,Analyze customer engagement.,Marketing
+711,How can I request time off?,Submit a request in Workday.,HR
+712,I would like to know: How do I request a refund?,Contact the finance department.,Finance
+713,I would like to know: How do I request PTO?,Submit a request in Workday.,HR
+714,Please tell me: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+715,Can I carry over unused PTO?,Check the annual PTO policy.,HR
+716,Could you explain: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+717,Please tell me: How do I measure customer retention?,Track repeat customer activity.,Marketing
+718,I would like to know: How do I report sick leave?,Notify your manager.,HR
+719,Could you explain: How do I submit an invoice?,Upload it to the finance portal.,Finance
+720,Quick question: How do I report sick leave?,Notify your manager.,HR
+721,Please tell me: How do I submit an invoice?,Upload it to the finance portal.,Finance
+722,Please tell me: Can I expense a hotel?,Follow the travel expense policy.,Finance
+723,I would like to know: How do I report sick leave?,Notify your manager.,HR
+724,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+725,Quick question: How do I measure customer retention?,Track repeat customer activity.,Marketing
+726,Could you explain: How do I launch a campaign?,Use the campaign management platform.,Marketing
+727,Could you explain: How can I request time off?,Submit a request in Workday.,HR
+728,Could you explain: How do I generate leads?,Use approved marketing campaigns.,Marketing
+729,What is customer segmentation?,Grouping customers by shared characteristics.,Marketing
+730,I would like to know: How can I request time off?,Submit a request in Workday.,HR
+731,Could you explain: How can I request time off?,Submit a request in Workday.,HR
+732,Please tell me: How do I update my benefits?,Visit the employee benefits portal.,HR
+733,Comment améliorer les ventes ?,Analyze customer engagement.,Marketing
+734,Could you explain: Who approves my vacation?,Your manager approves vacation requests.,HR
+735,Comment soumettre mes dépenses ?,Use the expense portal.,Finance
+736,Could you explain: How do I check my PTO balance?,Check your Workday profile.,HR
+737,Could you explain: How do I report sick leave?,,HR
+738,How do I prioritize sales leads?,,Marketing
+739,I have a question: Can I expense a hotel?,Follow the travel expense policy.,Finance
+740,How can I improve sales conversion?,Analyze customer engagement.,
+741,Please tell me: How do I update my benefits?,Visit the employee benefits portal.,HR
+742,Could you explain: What is the travel budget?,Review the corporate travel policy.,Finance
+743,Could you explain: How do I submit an invoice?,Upload it to the finance portal.,Finance
+744,¿Cómo genero clientes potenciales?,Use marketing campaigns.,Marketing
+745,Please tell me: How do I update my benefits?,Visit the employee benefits portal.,HR
+746,I have a question: What is the meal allowance?,Check the expense policy.,Finance
+747,¿Cómo presento mis gastos?,Use the expense portal.,Finance
+748,What is the meal allowance?,Check the expense policy.,Finance
+749,I have a question: How do I report sick leave?,Notify your manager.,HR
+750,Comment soumettre mes dépenses ?,Use the expense portal.,Finance
+751,I have a question: How do I report sick leave?,Notify your manager.,HR
+752,Could you explain: What is the travel budget?,Review the corporate travel policy.,Finance
+753,Please tell me: How do I request a refund?,Contact the finance department.,Finance
+754,I would like to know: Who approves my vacation?,Your manager approves vacation requests.,HR
+755,I would like to know: How do I request PTO?,Submit a request in Workday.,HR
+756,I would like to know: How do I track campaign performance?,Use the marketing dashboard.,Marketing
+757,Quick question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+758,Quick question: How do I launch a campaign?,Use the campaign management platform.,Marketing
+759,Please tell me: How do I submit expenses?,Use the expense management portal.,Finance
+760,I have a question: How can I request time off?,Submit a request in Workday.,HR
+761,I would like to know: How do I generate leads?,Use approved marketing campaigns.,Marketing
+762,I would like to know: How can I request time off?,Submit a request in Workday.,HR
+763,Quick question: How can I request time off?,Submit a request in Workday.,HR
+764,Please tell me: Can I expense a hotel?,Follow the travel expense policy.,Finance
+765,Quick question: What is the meal allowance?,Check the expense policy.,Finance
+766,Quick question: How do I calculate campaign ROI?,,Marketing
+767,Could you explain: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+768,Could you explain: How can I request time off?,Submit a request in Workday.,HR
+769,I would like to know: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+770,Quick question: How can I request time off?,Submit a request in Workday.,HR
+771,Please tell me: What is the parental leave policy?,Review the HR policy portal.,HR
+772,Could you explain: How can I request time off?,Submit a request in Workday.,HR
+773,Quick question: How do I request a refund?,Contact the finance department.,Finance
+774,I have a question: How do I submit expenses?,Use the expense management portal.,Marketing
+775,Could you explain: What is the parental leave policy?,Review the HR policy portal.,HR
+776,I have a question: How do I report sick leave?,Notify your manager.,HR
+777,Could you explain: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+778,Quick question: What is the travel budget?,Review the corporate travel policy.,Finance
+779,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+780,Could you explain: How do I request a refund?,Contact the finance department.,Finance
+781,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+782,I have a question: Can I expense a hotel?,Follow the travel expense policy.,Finance
+783,Could you explain: How can I request time off?,Submit a request in Workday.,HR
+784,Could you explain: What is the travel budget?,Review the corporate travel policy.,Finance
+785,What is the travel budget?,Review the corporate travel policy.,HR
+786,Quick question: What is the travel budget?,Review the corporate travel policy.,Finance
+787,Please tell me: What is the parental leave policy?,Review the HR policy portal.,HR
+788,Please tell me: How do I generate leads?,Use approved marketing campaigns.,Marketing
+789,I would like to know: How do I update my benefits?,Visit the employee benefits portal.,HR
+790,Quick question: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+791,I would like to know: What is customer segmentation?,Grouping customers by shared characteristics.,Marketing
+792,I have a question: How do I request a refund?,Contact the finance department.,Finance
+793,¿Cómo genero clientes potenciales?,Use marketing campaigns.,Marketing
+794,Comment demander des congés ?,Submit a request in Workday.,HR
+795,Comment soumettre mes dépenses ?,Use the expense portal.,Finance
+796,I have a question: How do I report sick leave?,Notify your manager.,HR
+797,Could you explain: Can I expense a hotel?,Follow the travel expense policy.,Finance
+798,I would like to know: Who approves my vacation?,Your manager approves vacation requests.,HR
+799,Quick question: What is the parental leave policy?,Review the HR policy portal.,HR
+800,Quick question: Who approves my vacation?,Your manager approves vacation requests.,HR
+801,I have a question: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+802,I would like to know: How do I measure customer retention?,Track repeat customer activity.,Marketing
+803,Quick question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+804,I have a question: How do I submit an invoice?,Upload it to the finance portal.,Finance
+805,Quick question: How can I request time off?,Submit a request in Workday.,HR
+806,How do I measure customer retention?,Track repeat customer activity.,Marketing
+807,Please tell me: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+808,How do I measure customer retention?,Track repeat customer activity.,Marketing
+809,Please tell me: Who approves my vacation?,Your manager approves vacation requests.,HR
+810,Could you explain: How can I request time off?,Submit a request in Workday.,HR
+811,Please tell me: Can I expense a hotel?,Follow the travel expense policy.,Finance
+812,Please tell me: How do I check my PTO balance?,Check your Workday profile.,HR
+813,Could you explain: How do I update my benefits?,Visit the employee benefits portal.,HR
+814,Could you explain: Who approves my vacation?,Your manager approves vacation requests.,HR
+815,I have a question: Who approves my vacation?,Your manager approves vacation requests.,HR
+816,Could you explain: What is the travel budget?,Review the corporate travel policy.,Finance
+817,¿Cómo genero clientes potenciales?,Use marketing campaigns.,Marketing
+818,I have a question: How do I launch a campaign?,Use the campaign management platform.,Marketing
+819,Please tell me: How do I submit an invoice?,Upload it to the finance portal.,Marketing
+820,How do I generate leads?,Use approved marketing campaigns.,Marketing
+821,I have a question: How do I request PTO?,Submit a request in Workday.,HR
+822,I have a question: How can I request time off?,Submit a request in Workday.,HR
+823,Quick question: How do I generate leads?,Use approved marketing campaigns.,Marketing
+824,I would like to know: How do I measure customer retention?,Track repeat customer activity.,Marketing
+825,I have a question: How can I get reimbursed?,Submit an expense report.,Finance
+826,Quick question: How do I measure customer retention?,Track repeat customer activity.,Marketing
+827,Quick question: How do I report sick leave?,Notify your manager.,HR
+828,I have a question: Can I expense a hotel?,Follow the travel expense policy.,Finance
+829,I would like to know: How do I check my PTO balance?,Check your Workday profile.,HR
+830,How do I submit expenses?,Use the expense management portal.,Finance
+831,Quick question: How do I request PTO?,Submit a request in Workday.,HR
+832,I would like to know: How do I update my benefits?,Visit the employee benefits portal.,HR
+833,Can I carry over unused PTO?,Contact your department directly.,
+834,Could you explain: What is customer segmentation?,Grouping customers by shared characteristics.,Marketing
+835,I have a question: How do I request PTO?,Submit a request in Workday.,HR
+836,Quick question: How can I improve sales conversion?,,Marketing
+837,I would like to know: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+838,Comment améliorer les ventes ?,Analyze customer engagement.,Marketing
+839,I would like to know: How do I check my PTO balance?,Check your Workday profile.,HR
+840,I would like to know: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+841,I would like to know: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+842,I have a question: How can I request time off?,Submit a request in Workday.,HR
+843,I have a question: What is the travel budget?,Review the corporate travel policy.,Finance
+844,I have a question: How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+845,Quick question: How can I get reimbursed?,,Finance
+846,Please tell me: How do I report sick leave?,Notify your manager.,HR
+847,Please tell me: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+848,How do I request a refund?,Contact the finance department.,Finance
+849,Could you explain: What is the travel budget?,Review the corporate travel policy.,Finance
+850,Please tell me: How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+851,I have a question: How do I check my PTO balance?,Check your Workday profile.,HR
+852,Please tell me: How do I update my benefits?,Visit the employee benefits portal.,
+853,Could you explain: How do I report sick leave?,Notify your manager.,HR
+854,I have a question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+855,Could you explain: How can I get reimbursed?,Submit an expense report.,Finance
+856,Please tell me: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+857,Please tell me: What is the parental leave policy?,Review the HR policy portal.,HR
+858,I would like to know: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+859,I would like to know: How can I get reimbursed?,Submit an expense report.,Finance
+860,I would like to know: How do I update my benefits?,Visit the employee benefits portal.,HR
+861,I have a question: How do I update my benefits?,Visit the employee benefits portal.,HR
+862,What is the parental leave policy?,Review the HR policy portal.,HR
+863,Quick question: How do I launch a campaign?,Use the campaign management platform.,Marketing
+864,Please tell me: Who approves my vacation?,Your manager approves vacation requests.,HR
+865,I have a question: Who approves my vacation?,Your manager approves vacation requests.,HR
+866,Quick question: How do I update my benefits?,Visit the employee benefits portal.,HR
+867,I have a question: How do I check my PTO balance?,Check your Workday profile.,HR
+868,I have a question: How do I update my benefits?,,HR
+869,Quick question: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+870,Could you explain: What is the parental leave policy?,Review the HR policy portal.,HR
+871,Could you explain: How can I request time off?,Submit a request in Workday.,Finance
+872,Quick question: How do I report sick leave?,Notify your manager.,HR
+873,How do I update my benefits?,Visit the employee benefits portal.,HR
+874,Please tell me: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+875,Could you explain: How do I update my benefits?,Visit the employee benefits portal.,HR
+876,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+877,Please tell me: How do I request a refund?,Contact the finance department.,Finance
+878,I would like to know: How do I measure customer retention?,Track repeat customer activity.,Marketing
+879,I have a question: Can I expense a hotel?,Follow the travel expense policy.,Finance
+880,Could you explain: What is the meal allowance?,Check the expense policy.,Finance
+881,Quick question: How do I request PTO?,Submit a request in Workday.,HR
+882,Can I expense a hotel?,Follow the travel expense policy.,Finance
+883,How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+884,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+885,Who approves my vacation?,Your manager approves vacation requests.,HR
+886,I would like to know: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+887,Can I expense a hotel?,Follow the travel expense policy.,Finance
+888,Please tell me: How do I request a refund?,Contact the finance department.,Finance
+889,,Submit a request in Workday.,HR
+890,Quick question: How do I report sick leave?,Notify your manager.,HR
+891,Please tell me: Can I expense a hotel?,Follow the travel expense policy.,Finance
+892,How do I measure customer retention?,Track repeat customer activity.,Marketing
+893,How can I request time off?,Submit a request in Workday.,HR
+894,Please tell me: How do I measure customer retention?,Track repeat customer activity.,Marketing
+895,I would like to know: Can I expense a hotel?,Follow the travel expense policy.,Finance
+896,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+897,Could you explain: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+898,I would like to know: Can I expense a hotel?,Follow the travel expense policy.,Finance
+899,Could you explain: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+900,I would like to know: How do I report sick leave?,Notify your manager.,HR
+901,How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+902,Quick question: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+903,What is the meal allowance?,Check the expense policy.,Finance
+904,Could you explain: How do I request a refund?,Contact the finance department.,Finance
+905,Quick question: What is the parental leave policy?,Review the HR policy portal.,HR
+906,Could you explain: How can I get reimbursed?,Submit an expense report.,Finance
+907,Could you explain: How do I launch a campaign?,Use the campaign management platform.,Marketing
+908,Quick question: What is the meal allowance?,Check the expense policy.,Finance
+909,I would like to know: How do I submit expenses?,Use the expense management portal.,Finance
+910,I would like to know: What is customer segmentation?,Grouping customers by shared characteristics.,Marketing
+911,Quick question: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+912,I would like to know: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+913,I have a question: How do I submit an invoice?,Upload it to the finance portal.,Finance
+914,Who approves my expenses?,Your authorized manager approves expenses.,Finance
+915,Who approves my expenses?,Your authorized manager approves expenses.,Finance
+916,Please tell me: Who approves my vacation?,Your manager approves vacation requests.,HR
+917,¿Cómo genero clientes potenciales?,Use marketing campaigns.,Marketing
+918,Comment demander des congés ?,Submit a request in Workday.,HR
+919,I have a question: How do I update my benefits?,Visit the employee benefits portal.,HR
+920,Who approves my vacation?,Your manager approves vacation requests.,HR
+921,I have a question: How can I get reimbursed?,Submit an expense report.,Finance
+922,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+923,I would like to know: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+924,Please tell me: Who approves my expenses?,Your authorized manager approves expenses.,Finance
+925,I would like to know: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+926,Quick question: How do I measure customer retention?,Track repeat customer activity.,Marketing
+927,Quick question: How can I request time off?,Submit a request in Workday.,HR
+928,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+929,How do I measure customer retention?,Track repeat customer activity.,Marketing
+930,I have a question: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+931,I would like to know: How do I request a refund?,Contact the finance department.,Finance
+932,Please tell me: Can I expense a hotel?,Contact your department directly.,Finance
+933,Quick question: Who approves my vacation?,Your manager approves vacation requests.,HR
+934,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+935,Quick question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+936,Could you explain: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+937,Please tell me: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+938,I would like to know: How do I submit expenses?,Use the expense management portal.,Finance
+939,,Use approved marketing campaigns.,Marketing
+940,I have a question: How do I submit an invoice?,Upload it to the finance portal.,Finance
+941,I have a question: What is the travel budget?,Review the corporate travel policy.,Finance
+942,Quick question: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+943,What is the meal allowance?,Check the expense policy.,Finance
+944,I have a question: Who approves my vacation?,Your manager approves vacation requests.,HR
+945,Can I expense a hotel?,Follow the travel expense policy.,Finance
+946,How do I update my benefits?,Visit the employee benefits portal.,HR
+947,Could you explain: How do I submit an invoice?,Upload it to the finance portal.,Finance
+948,Quick question: How do I check my PTO balance?,Check your Workday profile.,HR
+949,Could you explain: How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+950,What is the parental leave policy?,Review the HR policy portal.,HR
+951,Quick question: What is the parental leave policy?,Review the HR policy portal.,HR
+952,Quick question: How do I calculate campaign ROI?,Compare campaign returns against costs.,Marketing
+953,Could you explain: How do I launch a campaign?,Use the campaign management platform.,Marketing
+954,I would like to know: How do I request a refund?,Contact the finance department.,Finance
+955,Quick question: What is the meal allowance?,Check the expense policy.,Finance
+956,What is the travel budget?,Review the corporate travel policy.,Finance
+957,Could you explain: How do I submit expenses?,Use the expense management portal.,Finance
+958,I would like to know: How do I submit an invoice?,Upload it to the finance portal.,Finance
+959,I would like to know: What is the parental leave policy?,Review the HR policy portal.,HR
+960,Quick question: How can I request time off?,Submit a request in Workday.,HR
+961,Could you explain: How do I request a refund?,Contact the finance department.,Finance
+962,Could you explain: Can I expense a hotel?,Contact your department directly.,Finance
+963,I would like to know: How do I report sick leave?,Notify your manager.,HR
+964,I have a question: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+965,I would like to know: How do I launch a campaign?,Use the campaign management platform.,Marketing
+966,Please tell me: What is the travel budget?,Review the corporate travel policy.,Finance
+967,What is the meal allowance?,Check the expense policy.,Finance
+968,How do I check my PTO balance?,Check your Workday profile.,HR
+969,Could you explain: How can I get reimbursed?,Submit an expense report.,Finance
+970,Could you explain: How can I improve sales conversion?,Analyze customer engagement.,Marketing
+971,Please tell me: How do I launch a campaign?,Use the campaign management platform.,Marketing
+972,I would like to know: How do I submit expenses?,Use the expense management portal.,Finance
+973,I have a question: What is customer segmentation?,Grouping customers by shared characteristics.,Marketing
+974,How do I generate leads?,Use approved marketing campaigns.,Marketing
+975,How do I measure customer retention?,Track repeat customer activity.,Marketing
+976,Quick question: How can I get reimbursed?,Submit an expense report.,Finance
+977,I have a question: How do I request PTO?,Submit a request in Workday.,HR
+978,Please tell me: How do I measure customer retention?,Track repeat customer activity.,Marketing
+979,Could you explain: How do I launch a campaign?,Use the campaign management platform.,Marketing
+980,Quick question: How do I update my benefits?,Visit the employee benefits portal.,HR
+981,Please tell me: Can I carry over unused PTO?,Check the annual PTO policy.,HR
+982,I would like to know: What is the travel budget?,Review the corporate travel policy.,Finance
+983,I would like to know: How do I launch a campaign?,Use the campaign management platform.,Marketing
+984,Quick question: How do I generate leads?,Use approved marketing campaigns.,Marketing
+985,I have a question: How do I request a refund?,Contact the finance department.,Finance
+986,I have a question: What is customer segmentation?,Grouping customers by shared characteristics.,Marketing
+987,Please tell me: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+988,I have a question: How do I report sick leave?,Contact your department directly.,HR
+989,Could you explain: How do I measure customer retention?,Track repeat customer activity.,Marketing
+990,Quick question: What is the meal allowance?,Check the expense policy.,Finance
+991,I would like to know: What is customer segmentation?,Grouping customers by shared characteristics.,Marketing
+992,Could you explain: How do I prioritize sales leads?,Use the lead scoring model.,Marketing
+993,I have a question: How can I request time off?,Submit a request in Workday.,HR
+994,Could you explain: Who approves my vacation?,Your manager approves vacation requests.,HR
+995,Who approves my vacation?,Your manager approves vacation requests.,HR
+996,How do I submit expenses?,Use the expense management portal.,Finance
+997,Quick question: How do I request a refund?,Contact the finance department.,Finance
+998,Could you explain: What is the travel budget?,Review the corporate travel policy.,Finance
+999,Quick question: How do I request PTO?,Submit a request in Workday.,HR
+1000,Quick question: How can I request time off?,Submit a request in Workday.,HR
