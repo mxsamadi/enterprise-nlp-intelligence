@@ -18,8 +18,9 @@ questions = df["clean_question"].tolist()
 vectorizer = TfidfVectorizer(
     ngram_range=(1, 2),
     min_df=1,
-    max_df=1.0,
-    sublinear_tf=True
+    max_df=0.85,
+    sublinear_tf=True,
+    stop_words="english"
 )
 
 # 2. Convert questions into numerical vectors
@@ -81,7 +82,7 @@ def search_questions(query, top_k=5):
 
 
 # 7. Test search functionality
-query = "How can I request PTO?"
+query = "how can i request paid time off"
 
 print("\n--- Question Search ---")
 print("Query:", query)

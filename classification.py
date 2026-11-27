@@ -15,24 +15,35 @@ from gensim.models import Word2Vec
 # 1. Load and clean data
 df = pd.read_csv("data/processed_qa.csv")
 
-df = df.dropna(subset=["clean_question", "label"])
+df = df.dropna(
+    subset=["clean_question", "label", "intent"]
+)
+
 df = df[df["language"] == "en"]
 
-# Resolve inconsistent labels using majority voting
-# This is a simplified approach for demonstration
-df = (
+# Exclude ambiguous labels rather than
+# arbitrarily resolving conflicting records
+label_counts = (
     df.groupby("clean_question")["label"]
+    .transform("nunique")
+)
+
+df = df[label_counts == 1].copy()
+
+# Remove normalized duplicates
+df = df.drop_duplicates(
+    subset=["clean_question"]
+).copy()
+
+# Group questions by underlying business intent
+df["group"] = df["intent"]
+
+# 2. Split by intent group
+groups = (
+    df.groupby("group")["label"]
     .agg(lambda x: x.value_counts().index[0])
     .reset_index()
 )
-
-# Group the two known PTO paraphrases
-df["group"] = df["clean_question"].replace({
-    "how can i request time off": "how do i request pto"
-})
-
-# 2. Split by question group
-groups = df.drop_duplicates("group")
 
 train_groups, test_groups = train_test_split(
     groups["group"],
@@ -50,8 +61,16 @@ X_test = test["clean_question"]
 y_train = train["label"]
 y_test = test["label"]
 
+# Verify no intent leakage
+overlap = set(train["group"]) & set(test["group"])
+
+assert len(overlap) == 0
+
 print("Training samples:", len(X_train))
 print("Testing samples:", len(X_test))
+print("Training intents:", train["group"].nunique())
+print("Testing intents:", test["group"].nunique())
+print("Overlapping intents:", len(overlap))
 
 # 3. Evaluation function
 results = []

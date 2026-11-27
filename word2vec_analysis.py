@@ -94,7 +94,7 @@ def search_questions(query, top_k=5):
     return results
 
 # 7. Test question search
-query = "how can i request pto"
+query = "how can i request paid time off"
 
 print("\n--- Word2Vec Search ---")
 print("Query:", query)
